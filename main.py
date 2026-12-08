@@ -8,8 +8,8 @@ The coin charges cats rent; the line is delivered with a straight face.
 import os
 
 LINE = (
-    "CatRentCoin charges cats rent - my cat knocked over 3 glasses "
-    "at 4:12 AM and owes me a security deposit."
+    "CatRentCoin charges cats rent — my cat knocked over 3 glasses "
+    "at 4:12 AM and now owes a security deposit."
 )
 
 
